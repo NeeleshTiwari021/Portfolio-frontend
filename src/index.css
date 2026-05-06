@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+.scroll-snap {
+  scroll-snap-type: x mandatory;
+}
